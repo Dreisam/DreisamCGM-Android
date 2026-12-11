@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">德莱森 CGM SDK</string>
+    <string name="sdk_name_short">CGM SDK</string>
+    <string name="license_file_hint">SDK 授权文件：license.pem</string>
+    <string name="license_file_error">SDK 授权文件缺失或格式不正确，请检查 license.pem。</string>
+    <string name="access_token_hint">请输入自己的 accessToken</string>
+    <string name="access_token_required">请输入从平台获取的 accessToken。</string>
+    <string name="login_action">登录</string>
+    <string name="notifications_disabled">通知未开启，仍可登录和连接；通知栏中将不显示血糖更新。</string>
+    <string name="end_device_use">结束设备使用</string>
+    <string name="end_device_confirmation">是否结束当前设备的使用周期？此操作不可恢复，成功后该设备不可继续使用。SDK 将断开连接并清理本地设备及血糖数据。临时断开请勿使用此操作。</string>
+    <string name="device_usage_ended">设备已结束使用</string>
+    <string name="logout_action">退出登录</string>
+    <string name="logout_confirmation">是否退出登录并清理本地用户及血糖数据？此操作不会解除设备绑定或结束设备使用周期。</string>
+    <string name="glucose_unit">mmol/L</string>
+    <string name="glucose_column_title">血糖（mmol/L）</string>
+    <string name="sequence_column_title">连续序号</string>
+    <string name="data_title">数据</string>
+    <string name="cancel_action">取消</string>
+    <string name="confirm_action">确定</string>
+</resources>
+

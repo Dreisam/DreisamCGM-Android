@@ -1,0 +1,7 @@
+# Local Android configuration and signing material
+/local.properties
+*.jks
+*.keystore
+.gradle/
+.idea/
+**/build/

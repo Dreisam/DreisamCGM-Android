@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Dreisam CGM SDK</string>
+    <string name="sdk_name_short">CGM SDK</string>
+    <string name="sdk_product_id" translatable="false">dreisam-cgm</string>
+    <string name="license_file_hint">SDK authorization: license.pem</string>
+    <string name="license_file_error">SDK authorization file is missing or invalid. Check license.pem.</string>
+    <string name="access_token_hint">Enter your own accessToken</string>
+    <string name="access_token_required">Enter an accessToken obtained from the platform.</string>
+    <string name="login_action">Log in</string>
+    <string name="notifications_disabled">Notifications are disabled. You can still log in and connect; glucose updates will not appear in the notification drawer.</string>
+    <string name="end_device_use">End device use</string>
+    <string name="end_device_confirmation">End the current device usage cycle? This cannot be undone. After success, this device can no longer be used. The SDK will disconnect and clear its local device and glucose data. For a temporary disconnection, do not use this action.</string>
+    <string name="device_usage_ended">Device usage ended</string>
+    <string name="logout_action">Log out</string>
+    <string name="logout_confirmation">Log out and clear the local user and glucose data? This does not unbind the device or end its usage cycle.</string>
+    <string name="glucose_unit">mmol/L</string>
+    <string name="glucose_column_title">Glucose (mmol/L)</string>
+    <string name="sequence_column_title">Sequence</string>
+    <string name="data_title">Data</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="confirm_action">Confirm</string>
+</resources>
